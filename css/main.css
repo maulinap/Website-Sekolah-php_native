@@ -1,0 +1,202 @@
+/* Reset margin bawaan */
+* {
+    margin: 0px auto;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* Container utama */
+.container {
+    min-height: 100%;
+    flex: 1;
+}
+
+/* Header */
+.header {
+    background-color: #87CEFA;
+    border: 1px solid #f0f0f0;
+    border-radius: 2px;
+    padding: 5px;
+    min-height: 35px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+}
+
+.judul-header {
+    font-size: 20px;
+    font-family: 'Lora', serif;
+    color: rgb(251, 251, 251);
+    text-shadow:
+    -1px -1px 0 #777676,  
+     1px -1px 0 #777676,
+    -1px  1px 0 #777676,
+     1px  1px 0 #777676;
+    margin: 0;
+}
+
+
+header h3.deskripsi {
+    text-align: center;
+}
+
+/* Konten umum */
+.content {
+    text-align: center;
+}
+
+/* ----------------------------- */
+/* MENU NAVIGASI */
+/* ----------------------------- */
+.menu {
+    background: #0cf;
+    padding: 15px 0; /* Padding atas-bawah diperkecil */
+    margin-bottom: 1px;
+    text-align: center;
+    min-height: 30px;
+}
+
+
+div.menu ul {
+    list-style: none;
+    overflow: hidden;
+}
+
+div.menu ul li {
+    float: left;
+    text-transform: uppercase;
+}
+
+div.menu ul li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #2c2c2c;
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+div.menu ul li a:hover,
+div.menu ul li a.hoverover {
+    cursor: pointer;
+    color: #fff;
+}
+
+/* Halaman konten */
+div.halaman {
+    text-align: center;
+}
+
+/* ----------------------------- */
+/* FOOTER */
+/* ----------------------------- */
+.footer {
+    background-color: #333 !important;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+}
+
+.footer-container {
+    background-color: #333 !important;
+    padding: 10px;
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-radius: 0;
+}
+
+.footer-section {
+    background-color: #333 !important;
+    padding: 10px;
+    text-align: left;
+    max-width: 350px;
+    border-radius: 0;
+}
+
+.footer-section h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #ffffff !important;
+}
+
+.footer-section p {
+    font-size: 12px;
+    margin: 3px 0;
+    margin-bottom: 20px;
+    color: white !important;
+}
+
+.footer-section a {
+    font-size: 12px;
+    color: #00ff00 !important;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-section a:hover {
+    color: #ffcc00 !important;
+}
+
+/* ----------------------------- */
+/* IKON SOSIAL MEDIA */
+/* ----------------------------- */
+.social-icons {
+    padding: 5px 0;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.social-icons a {
+    background-color: #333;
+    color: white !important;
+    font-size: 14px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    border-radius: 0;
+}
+
+.social-icons a:hover {
+    background-color: #555;
+    color: #ffcc00;
+}
+
+/* ----------------------------- */
+/* RESPONSIF UNTUK MOBILE */
+/* ----------------------------- */
+@media (max-width: 768px) {
+    .footer {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        background-color: #333 !important;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}

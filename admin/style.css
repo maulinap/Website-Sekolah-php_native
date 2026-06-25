@@ -1,0 +1,385 @@
+/* Reset margin dan padding default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Pastikan body dan html memenuhi tinggi layar */
+html, body {
+    height: 100%;
+    background-color: #f4f4f4;
+    overflow: auto;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background-color: #007bff;
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+/* Submenu dropdown */
+.navbar ul li ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0056b3;
+    min-width: 150px;
+    display: none;
+    list-style: none;
+    padding: 0;
+    border-radius: 5px;
+}
+
+.navbar ul li ul li a {
+    padding: 10px;
+    display: block;
+    color: white;
+    text-align: left;
+}
+
+.navbar ul li:hover ul, .dropdown-content.show {
+    display: block;
+}
+
+.navbar ul li ul li a:hover {
+    background-color: #003f7f;
+}
+
+/* Wrapper utama */
+.container-admin {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 60px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h3 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #531397;
+    color: white;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.btn-edit {
+    background-color: #ebbe36;
+    color: rgb(247, 243, 243);
+    font-weight: bold;
+}
+
+.btn-edit:hover {
+    background-color: #ebbe36;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-delete:hover {
+    background-color: #bd2130;
+}
+
+.btn-tambah {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.btn-tambah:hover {
+    background-color: #218838;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    background-color: #007bff;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    position: relative;
+    bottom: 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .container-admin {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+/* ========================== */
+/* TAMBAHAN CSS UNTUK .container-pendaftaran & .container-saran */
+/* ========================== */
+.container-pendaftaran, .container-saran {
+    width: 90%;
+    max-width: 1000px;
+    background: white;
+    padding: 20px;
+    margin: 120px auto 30px; /* Tambahkan margin atas untuk menghindari navbar */
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Memastikan bisa di-scroll */
+    max-height: 80vh; /* Agar tidak terlalu panjang */
+}
+
+.container-pendaftaran h3, .container-saran h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Tambahan untuk memastikan tabel dalam container bisa di-scroll */
+.container-pendaftaran table, .container-saran table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.container-pendaftaran th, .container-saran th, 
+.container-pendaftaran td, .container-saran td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.container-pendaftaran th, .container-saran th {
+    background-color: #531397;
+    color: white;
+    text-align: center;
+}
+
+.container-pendaftaran tbody tr:nth-child(even), 
+.container-saran tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.container-pendaftaran tbody tr:hover, 
+.container-saran tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsif */
+@media screen and (max-width: 768px) {
+    .container-pendaftaran, .container-saran {
+        width: 95%;
+        padding: 15px;
+    }
+    
+    .container-pendaftaran table, .container-saran table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+/* CSS Baru untuk .container-guru */
+.container-guru {
+    width: 90%;
+    max-width: 1200px;
+    background: white;
+    padding: 20px;
+    margin: 120px auto 30px; /* Menghindari navbar */
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Bisa di-scroll */
+    max-height: 80vh; /* Agar tidak terlalu panjang */
+}
+
+.container-guru h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.container-guru table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.container-guru th, .container-guru td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.container-guru th {
+    background-color: #531397;
+    color: white;
+    text-align: center;
+}
+
+.container-guru tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.container-guru tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsif untuk .container-guru */
+@media screen and (max-width: 768px) {
+    .container-guru {
+        width: 95%;
+        padding: 15px;
+    }
+    
+    .container-guru table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Tambahkan padding pada body agar tidak tertutup navbar */
+body {
+    padding-top: 60px; /* Sesuaikan dengan tinggi navbar */
+}
+
+/* Gaya untuk tulisan "Dashboard Administrator" */
+.welcome-text {
+    text-align: center;
+    background-color: #180d7b;
+    color: white;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px; /* Gunakan min-height agar teks tetap terlihat */
+    line-height: normal;
+    margin: 0 auto; /* Pastikan tidak ada margin negatif */
+}
+
+/* Wrapper untuk menyusun grafik dalam satu baris */
+.chart-wrapper {
+    display: flex;
+    justify-content: space-between; /* Supaya grafik sejajar di samping */
+    align-items: flex-start;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    gap: 20px; /* Jarak antara grafik */
+}
+
+/* Container grafik */
+.chart-container, .chart-container2 {
+    flex: 1; /* Agar kedua grafik memiliki ukuran yang sama */
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    min-width: 300px; /* Agar grafik tidak terlalu kecil */
+    text-align: center;
+}
+
+/* Jika layar terlalu kecil, buat grafik dalam satu kolom */
+@media (max-width: 768px) {
+    .chart-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .chart-container, .chart-container2 {
+        width: 100%;
+    }
+}
+
